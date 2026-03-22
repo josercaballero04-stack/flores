@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Flores para ti 🌻</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="sunflower">
+🌻
+</div>
+
+<h1 class="text">
+Para la mejor,<br>
+porque mereces esto y más 💛
+</h1>
+
+</div>
+
+<div class="petals"></div>
+
+<script>
+
+const petals = document.querySelector(".petals");
+
+function crearPetalo(){
+
+const petalo = document.createElement("span");
+
+petalo.innerHTML="🌼";
+
+petalo.classList.add("petal");
+
+petalo.style.left=Math.random()*100+"vw";
+
+petalo.style.animationDuration=3+Math.random()*3+"s";
+
+petals.appendChild(petalo);
+
+setTimeout(()=>{
+petalo.remove();
+},6000)
+
+}
+
+setInterval(crearPetalo,300);
+
+</script>
+
+</body>
+</html>
